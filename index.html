@@ -1,0 +1,123 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- newer version Bootstrap 5.2 or later -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Readify</title>
+  </head>
+  <body>
+    <nav class="navbar bg-body-tertiary p-3">
+      <div class="container-fluid">
+        <a href="index.html " class="navbar-brand Brand fs-3 fst-italic"
+          >Readify</a
+        >
+        <form class="d-flex m-0">
+          <a href="login.html" class="btn btn-outline-primary me-2" id="login"
+            >Login</a
+          >
+          <a href="register.html" class="btn btn-outline-success" id="register"
+            >Register</a
+          >
+          <span class=" text fw-bold hello d-none">Hello,</span>
+          <a href="#" class="btn fw-bold" id="userinfo"></a>
+          <a href="#" class="btn fs-4 me-3 position-relative">
+            <i class="fa-solid fa-cart-shopping cart d-none position-relative"
+              ><span class="badge position-absolute"></span>
+            </i>
+
+            <div class="cartcontainer p-3 d-none">
+              <div class="cart-items"></div>
+              <!-- <div class="column">
+                   <div class="card mb-3" style="max-width: 400px ;max-height: 200px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="images/plant1.avif"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">
+                  This is a wider card with supporting text below as a natural
+                </p>
+                /ip class="card-text">
+                  <small class="text-muted">Last updated 3 mins ago</small>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+              <button class="btn btn-outline-primary viewallproducts">
+                View All Products
+              </button>
+            </div>
+          </a>
+          <a href="" class="btn btn-outline-danger me-2 d-none" id="logout"
+            >Log Out
+          </a>
+        </form>
+      </div>
+    </nav>
+
+    <div class="second">
+      <div class="container p-5">
+        <form class="d-flex" role="search">
+          <select
+            class="form-select me-2 w-25"
+            aria-label="Default select example"
+          >
+            <option selected value="category">Search by Category</option>
+            <option value="name">Search by Product Name</option>
+          </select>
+          <input
+            class="form-control me-2 letter"
+            type="search"
+            placeholder="Search..."
+            aria-label="Search"
+          />
+          <button class="btn btn-outline-success w-25 searchbtn" type="submit">
+            Search
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="product">
+      <div class="container p-5 pt-0">
+        <div class="row products g-5">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-center h-100">
+              <img src="images/plant1.avif" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Dracaena Compacta Cane</h5>
+                <p class="card-text"><span class="fw-bold">Price</span>: 50$</p>
+
+                <button class="btn btn-light favorite-btn " data-id="${item.id}">
+                  <i class="fa fa-heart fs-4"></i>
+                </button>
+                <button class="btn btn-primary cartbtn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- end of card -->
+        </div>
+      </div>
+    </div>
+    <!-- design of the cards in the cart  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
